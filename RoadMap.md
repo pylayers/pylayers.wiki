@@ -1,3 +1,8 @@
+Open Street Map integation 
+--------------------------
+
+The open street map integration is working. It would be useful add cycles has osm relations, in order to avoid having to build it each time a new layout is loaded. 
+
 Ray tracing 
 -----------
 
