@@ -1,2 +1,2 @@
-Pylayers support open street map file format 
+Pylayers supports open street map file format 
 
