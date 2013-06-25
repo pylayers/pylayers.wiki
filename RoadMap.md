@@ -3,7 +3,7 @@ Open Street Map integation
 
 The open street map integration is working. 
 
-A project with Indoor OSM is visible at http://indoorosm.uni-hd.de/
+An other project with a dedicated Indoor OSM format is also visible at http://indoorosm.uni-hd.de/
 
 It would be useful to add cycles as osm relations, in order to avoid having to build it each time a new layout is loaded. 
 
