@@ -1,7 +1,11 @@
 Open Street Map integation 
 --------------------------
 
-The open street map integration is working. It would be useful to add cycles as osm relations, in order to avoid having to build it each time a new layout is loaded. 
+The open street map integration is working. 
+
+A project with Indoor OSM is visible at http://indoorosm.uni-hd.de/
+
+It would be useful to add cycles as osm relations, in order to avoid having to build it each time a new layout is loaded. 
 
 Ray tracing 
 -----------
