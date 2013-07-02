@@ -18,16 +18,16 @@
 * Incremental RT 
 The ray tracing using the signature concept is not yet implemented incrementally. One short term goal would be to take advantage of a signature for a given radio link to evaluate faster an other link when teither the Tx or the Rx has moved incrementally
 
-## Version 0.4 
+## Version 0.5 
 
 * Diffraction integration 
 
-## Version 0.5 
+## Version 0.6
 
 * Outdoor and Indoor/Outdoor 
  Warning Diffraction coefficients are'nt implemented yet 
 
-# Version 0.6 
+# Version 0.7 
 
 * Multi Level 
 The open street map integration is working. 
@@ -36,10 +36,3 @@ An other project with a dedicated Indoor OSM format is also visible at http://in
 
 It would be useful to add cycles as osm relations, in order to avoid having to build it each time a new layout is loaded. 
 
-Ray tracing 
------------
-
-
-
-Diffraction Coefficients
-------------------------
