@@ -16,4 +16,6 @@ The ray tracing using the signature concept is not yet implemented incrementally
 Diffraction Coefficients
 ------------------------
 
-The diffraction coefficient are'nt implemented this is for v0.2 
+Diffraction coefficients
+***
+ are'nt implemented this is for v0.2 
