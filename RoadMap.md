@@ -2,7 +2,7 @@
 
 * Ray tracing Python 
 * Ray tracing C 
-* Open Street Map format integation 
+* Open Street Map format integration 
 
 ## Version 0.2
 
