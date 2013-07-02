@@ -7,6 +7,7 @@
 ## Version 0.2
 
 * Layout with multi subsegment
+* Code fully tested nose_test with no error 
 
 ## Version 0.3 
 
