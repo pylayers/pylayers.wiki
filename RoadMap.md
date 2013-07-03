@@ -11,8 +11,7 @@
 
 ## Version 0.3 
 
-* Body integration 
-* WSNET integration 
+* Body integration  
 
 ## Version 0.4
 
