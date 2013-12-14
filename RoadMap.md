@@ -15,6 +15,7 @@ It would be useful to add cycles as osm relations, in order to avoid having to b
 * Windows installation is now successfull
 * Easier installation 
 * RSSI with RT has been implemented
+* More test coverage using ipython notebooks for automatic documentation generation
 
 ## Version 0.3 
 
