@@ -16,6 +16,7 @@ It would be useful to add cycles as osm relations, in order to avoid having to b
 * Easier installation 
 * RSSI with RT has been implemented
 * More test coverage using ipython notebooks for automatic documentation generation
+* Layout.editor() is more robust.
 
 ## Version 0.3 
 
