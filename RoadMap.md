@@ -11,6 +11,10 @@ It would be useful to add cycles as osm relations, in order to avoid having to b
 
 * Layout with multi subsegment
 * Code fully tested nose_test with no error 
+* Signatures can be saved (.sig)
+* Windows installation is now successfull
+* Easier installation 
+* RSSI with RT has been implemented
 
 ## Version 0.3 
 
