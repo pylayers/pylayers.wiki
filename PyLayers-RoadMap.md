@@ -21,6 +21,7 @@ It would be useful to add cycles as osm relations, in order to avoid having to b
 ## Version 0.3 
 
 * Body integration  
+* Replacing geomview output by mayavi 
 
 ## Version 0.4
 
