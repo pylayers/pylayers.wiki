@@ -39,7 +39,6 @@ The ray tracing using the signature concept is not yet implemented incrementally
 ## Version 0.6
 
 * Outdoor and Indoor/Outdoor 
- Warning Diffraction coefficients are'nt implemented yet 
 
 ## Version 0.7 
 
