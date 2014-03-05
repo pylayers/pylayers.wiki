@@ -22,11 +22,15 @@ It would be useful to add cycles as osm relations, in order to avoid having to b
 
 * Body integration  
 * Replacing geomview output by mayavi 
+* Full description of API
+* Save data in hdf5 
 
 ## Version 0.4
 
 * Incremental RT 
 The ray tracing using the signature concept is not yet implemented incrementally. One short term goal would be to take advantage of a signature for a given radio link to evaluate faster an other link when teither the Tx or the Rx has moved incrementally
+* Intergration with scikit-RF 
+* MIMO system
 
 ## Version 0.5 
 
