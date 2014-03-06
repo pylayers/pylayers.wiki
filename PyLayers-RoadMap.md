@@ -29,7 +29,7 @@ It would be useful to add cycles as osm relations, in order to avoid having to b
 
 * Incremental RT 
 The ray tracing using the signature concept is not yet implemented incrementally. One short term goal would be to take advantage of a signature for a given radio link to evaluate faster an other link when teither the Tx or the Rx has moved incrementally
-* Intergration with scikit-RF 
+* Intergration with scikit-RF (http://www.scikit-rf.org/)
 * MIMO system
 
 ## Version 0.5 
@@ -43,5 +43,4 @@ The ray tracing using the signature concept is not yet implemented incrementally
 ## Version 0.7 
 
 * Multi Level 
-
 
