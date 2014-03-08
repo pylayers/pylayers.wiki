@@ -36,7 +36,7 @@ The ray tracing using the signature concept is not yet implemented incrementally
 
 ## Version 0.5 
 
-* Diffraction integration 
+* Diffraction integration (required for outdoor)
 
 ## Version 0.6
 
