@@ -33,6 +33,7 @@ The ray tracing using the signature concept is not yet implemented incrementally
 * MIMO system
 * WiFi standards
 * Indoor Coverage Optimization
+* Simpy v2.x => Simpy v3
 
 ## Version 0.5 
 
