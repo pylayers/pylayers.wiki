@@ -1,1 +1,1 @@
-PyLayser will be presented at Lisbon @ EUCAP 2014
+PyLayers will be presented at Lisbon @ EUCAP 2014
