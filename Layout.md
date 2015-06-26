@@ -1,4 +1,4 @@
-+ A Layout can be importe as follow
++ A Layout can be imported as follow
 
 > from pylayer.gis.layout import *
 
@@ -6,7 +6,7 @@
 
 
 A Layout can be translated by adding a 3D vector 
-
+importe
 > Lt = L + np.array([10,20,3])
 
 A Layout can be scaled by multiplying by a scalar.
