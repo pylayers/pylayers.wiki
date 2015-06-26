@@ -14,4 +14,4 @@ A Layout can be scaled by multiplying by a scalar.
 > Ls = Lt*4
 
 
-+ Define the $z_min$ of the layout 
++ Define the z_min of the layout 
