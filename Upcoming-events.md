@@ -1,1 +1,1 @@
-+ IRACON in Lille 
++  [IRACON](http://www.cost.eu/COST_Actions/ca/CA15104) Meeting in Lille 
