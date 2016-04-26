@@ -39,16 +39,11 @@ The ray tracing using the signature concept is not yet implemented incrementally
 
 * Diffraction integration (required for outdoor)
 
-## Version 0.6
-
 * Outdoor and Indoor/Outdoor 
 
-## Version 0.7 
+## Version 0.6
 
 * Multi Level 
+* mmW scenarios
+* Beamforming 
 
-- [ ] a bigger project
-  - [ ] first subtask #1234
-  - [ ] follow up subtask #4321
-  - [ ] final subtask cc @mention
-- [ ] a separate task
