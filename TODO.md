@@ -11,4 +11,11 @@
 - [x] MIMO Implementation 
 
 - [ ] 5G
+
+# Modification of the Layout data format
+
+- [ ] group slab and mat information of a layout in a zip file 
+
+
+
  
