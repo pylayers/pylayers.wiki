@@ -14,7 +14,9 @@
 
 # Modification of the Layout data format
 
-- [ ] group slab and mat information of a layout in a zip file 
+- [ x] group slab and mat information of a layout the .ini file
+- [ ] Exporting an osm file in .ini file 
+
 
 
 
